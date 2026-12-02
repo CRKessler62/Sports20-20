@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "lastUpdated": "2026-12-01T06:46:56.785227+00:00",
+  "lastUpdated": "2026-12-02T04:21:15.078224+00:00",
   "leagues": {
     "AL": {
       "offense": {
@@ -840,7 +840,7 @@
             "rank": 2,
             "player": "Luis Arraez",
             "team": "Philadelphia Phillies",
-            "position": "2B",
+            "position": "1B",
             "value": ".310"
           },
           {
@@ -877,7 +877,7 @@
             "rank": 2,
             "player": "Luis Arraez",
             "team": "Philadelphia Phillies",
-            "position": "2B",
+            "position": "1B",
             "value": "185"
           },
           {
@@ -1541,7 +1541,7 @@
             "rank": 1,
             "player": "Luis Arraez",
             "team": "Philadelphia Phillies",
-            "position": "2B",
+            "position": "1B",
             "value": "394"
           },
           {
