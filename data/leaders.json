@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "lastUpdated": "2026-12-02T04:21:15.078224+00:00",
+  "lastUpdated": "2026-12-03T04:54:00.380884+00:00",
   "leagues": {
     "AL": {
       "offense": {
@@ -407,7 +407,7 @@
             "rank": 5,
             "player": "Leody Taveras",
             "team": "Baltimore Orioles",
-            "position": "CF",
+            "position": "OF",
             "value": "6"
           }
         ]
