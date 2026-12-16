@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "lastUpdated": "2026-12-15T16:44:48.043004+00:00",
+  "lastUpdated": "2026-12-16T08:02:12.587599+00:00",
   "leagues": {
     "AL": {
       "offense": {
@@ -41,43 +41,7 @@
             "value": ".287"
           }
         ],
-        "hits": [
-          {
-            "rank": 1,
-            "player": "Yandy D\u00edaz",
-            "team": "Tampa Bay Rays",
-            "position": "DH",
-            "value": "180"
-          },
-          {
-            "rank": 2,
-            "player": "Yordan Alvarez",
-            "team": "Houston Astros",
-            "position": "DH",
-            "value": "179"
-          },
-          {
-            "rank": 3,
-            "player": "Chandler Simpson",
-            "team": "Tampa Bay Rays",
-            "position": "LF",
-            "value": "175"
-          },
-          {
-            "rank": 4,
-            "player": "Junior Caminero",
-            "team": "Tampa Bay Rays",
-            "position": "3B",
-            "value": "170"
-          },
-          {
-            "rank": 5,
-            "player": "Kevin McGonigle",
-            "team": "Detroit Tigers",
-            "position": "SS",
-            "value": "168"
-          }
-        ],
+        "hits": [],
         "homeRuns": [
           {
             "rank": 1,
